@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -345,7 +345,7 @@ footer .pill{border-color:#F5EBDF}
     <li><a href="#mensagens">Mensagens</a></li>
     <li><a href="#diretrizes">Diretrizes</a></li>
   </ul>
-  <button class="toggle mono" id="theme" aria-label="Alternar tema claro e escuro"><i></i><span id="themeLabel">Aveia</span></button>
+  <button class="toggle mono" id="theme" aria-label="Alternar tema claro e escuro"><i></i><span id="themeLabel">Preto</span></button>
 </nav>
 
 <!-- HERO -->
@@ -751,7 +751,7 @@ if(matchMedia('(pointer:fine)').matches){let x=0,y=0,tx=0,ty=0;
 }
 
 /* init */
-setTheme(store.get('bamba-theme')==='dark'?'dark':'light');
+setTheme(store.get('bamba-theme')||'dark');
 paintAssets();
 })();
 </script>
